@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLENQ Premium Essentials</title>
+<meta name="claude:search" content="Siyah beyaz bir tişört markası için tek sayfalık satış sitesi. Ziyaretçi siyah, beyaz veya ikili paket tişört seçer, beden belirler ve ödeme bağlantısına ya da WhatsApp siparişine geçer. Yağmurlu şehir fotoğrafları, siyah beyaz moda çekimleri ve ince serif logoyla editoryal bir moda dergisi havasında.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, editorial, expensive; few words, lots of air.
+   IDEA: a black and white fashion magazine you can buy from.
+   PICTURE: the rainy Istanbul street fills the first screen, wordmark over it.
+   COLOUR and TYPE: black #0b0b0b, paper white #f4f2ee, grey #8a8782; Cormorant Garamond wordmark + Jost.
+   LAYOUT: full-bleed photo bands alternating with white product pages. */
+:root{--bk:#0b0b0b;--wh:#f4f2ee;--gr:#8a8782;--ln:#2a2a2a;--soft:#e6e3de;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bk);color:var(--wh);font:300 16px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+.small{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+button,a.btn{font:inherit;cursor:pointer;min-height:48px;padding:0 26px;border:1px solid currentColor;background:none;color:inherit;letter-spacing:.14em;text-transform:uppercase;font-size:13px;font-weight:400;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:background .25s,color .25s}
+:focus-visible{outline:2px solid var(--gr);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:linear-gradient(#0b0b0bd9,#0b0b0b00);transition:background .3s}
+.top.solid{background:#0b0b0bf2;border-bottom:1px solid var(--ln)}
+.mark{font-family:"Cormorant Garamond",serif;font-size:24px;letter-spacing:.32em;color:var(--wh);text-decoration:none;padding-left:.32em}
+.top nav{display:flex;gap:clamp(14px,2.4vw,32px);flex-wrap:wrap}
+.top nav a{color:var(--wh);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;padding:12px 0}
+.top nav a:hover{opacity:1}
+@media(max-width:700px){.top nav a:not(.cta){display:none}}
+</style>
+<header class="top" id="top">
+  <a class="mark" href="#home">BLENQ</a>
+  <nav>
+    <a href="#koleksiyon">Koleksiyon</a>
+    <a href="#kumas">Kumaş</a>
+    <a href="#beden">Beden</a>
+    <a href="#sss">SSS</a>
+    <a class="cta" href="#koleksiyon">Satın al</a>
+  </nav>
+</header>
+
+<style>
+.hero{position:relative;height:min(100svh,980px);min-height:560px;display:grid;place-items:center;text-align:center;overflow:hidden}
+.hero img{position:absolute;inset:0;object-position:62% 50%;animation:drift 18s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0b66,#0b0b0b10 40%,#0b0b0bcc)}
+.hero .in{position:relative;z-index:2;padding:0 16px}
+.hero h1{font-size:clamp(64px,14vw,168px);letter-spacing:.2em;padding-left:.2em;font-weight:400}
+.hero .tag{margin:14px 0 40px;display:flex;align-items:center;gap:18px;justify-content:center}
+.hero .tag::before,.hero .tag::after{content:"";width:48px;height:1px;background:currentColor;opacity:.6}
+.hero .btn{border-color:var(--wh);background:var(--wh);color:var(--bk)}
+.hero .btn:hover{background:transparent;color:var(--wh)}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+</style>
+<section class="hero" id="home">
+  <img src="istanbul.jpg" alt="Yağmurlu İstiklal Caddesi, nostaljik tramvay ve Galata Kulesi" fetchpriority="high">
+  <div class="in">
+    <h1>BLENQ</h1>
+    <p class="small tag" lang="en">Premium Essentials</p>
+    <a class="btn" href="#koleksiyon">Koleksiyonu gör</a>
+  </div>
+</section>
+
+<style>
+.intro{background:var(--wh);color:var(--bk);text-align:center}
+.intro p.serif{font-size:clamp(26px,3.6vw,42px);max-width:28ch;margin:0 auto;line-height:1.2}
+.intro .small{color:var(--gr);margin-top:22px}
+</style>
+<section class="band intro">
+  <p class="serif">İki renk. Tek kesim. Her gün giyilecek kadar iyi bir tişört.</p>
+  <p class="small">%100 premium pamuk · Siyah &amp; Beyaz</p>
+</section>
+
+<style>
+.shop{background:var(--wh);color:var(--bk);padding-top:0}
+.shop h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:8px}
+.shop .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--soft);padding-bottom:20px;margin-bottom:clamp(28px,4vw,48px)}
+.shop .head p{margin:0;color:#5d5a55;max-width:46ch}
+.prod{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding-bottom:clamp(48px,6vw,88px)}
+.prod+.prod{border-top:1px solid var(--soft);padding-top:clamp(48px,6vw,88px)}
+.prod:nth-of-type(even) .gal{order:2}
+.gal{display:grid;gap:10px}
+.main{aspect-ratio:4/5;background:#ddd;overflow:hidden}
+.main img{transition:opacity .35s}
+.thumbs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.thumbs button{flex:none;width:76px;height:92px;padding:0;border:1px solid transparent;scroll-snap-align:start;opacity:.55;min-height:0}
+.thumbs button[aria-pressed=true]{opacity:1;border-color:var(--bk)}
+.info{position:sticky;top:96px}
+.info h3{font-size:clamp(32px,3.6vw,46px)}
+.price{font-size:22px;margin:12px 0 4px;font-weight:400;white-space:nowrap}
+.sample{font-size:13px;color:var(--gr);margin:0 0 20px}
+.info>p{color:#47443f;margin:0 0 24px;max-width:46ch}
+.lbl{font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px;display:flex;justify-content:space-between}
+.lbl a{color:var(--gr);letter-spacing:.06em;text-transform:none}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;border:0;padding:0}
+.sizes button{min-width:56px;padding:0 12px;letter-spacing:.06em;border-color:#cfcbc4}
+.sizes button[aria-pressed=true]{background:var(--bk);color:var(--wh);border-color:var(--bk)}
+.acts{display:grid;gap:10px}
+.btn.buy{background:var(--bk);color:var(--wh);border-color:var(--bk);width:100%}
+.btn.buy:hover{background:transparent;color:var(--bk)}
+.wa{width:100%;border-color:#cfcbc4}
+.note{font-size:13px;color:#8a3b2a;min-height:20px;margin:8px 0 0}
+.feat{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--soft)}
+.feat li{padding:11px 0;border-bottom:1px solid var(--soft);font-size:15px;display:flex;justify-content:space-between;gap:12px}
+.feat li span:last-child{color:#5d5a55;text-align:right}
+@media(max-width:820px){.prod{grid-template-columns:1fr}.prod:nth-of-type(even) .gal{order:0}.info{position:static}}
+</style>
+<section class="band shop" id="koleksiyon">
+  <div class="wrap">
+    <div class="head" style="padding-top:clamp(40px,6vw,96px)">
+      <div><p class="small" style="color:var(--gr);margin:0 0 10px">Koleksiyon</p><h2>Essential T-Shirt</h2></div>
+      <p>Renk ve bedeni seç, güvenli ödeme sayfasına geç. İstersen siparişini WhatsApp üzerinden de verebilirsin.</p>
+    </div>
+    <div id="products"></div>
+  </div>
+</section>
+
+<style>
+.look{background:var(--bk)}
+.look .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(180px,24vw,320px);gap:8px;grid-auto-flow:dense}
+.look .grid figure{margin:0;overflow:hidden;background:#151515}
+.look .grid img{transition:transform 1.2s ease}
+.look .grid figure:hover img{transform:scale(1.04)}
+.look .tall{grid-row:span 2}
+.look .wide{grid-column:span 2}
+.look .t{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.look h2{font-size:clamp(34px,4.4vw,52px)}
+.look .t p{color:var(--gr);margin:0;max-width:40ch}
+.logo-tile{display:grid;place-items:center;background:#111}
+@media(max-width:700px){.look .grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw}.look .wide{grid-column:span 2}}
+</style>
+<section class="band look" id="lookbook">
+  <div class="wrap">
+    <div class="t"><h2>Lookbook</h2><p>Sade kesim, net renk. Kot, keten pantolon ya da ceketin altında aynı duruş.</p></div>
+    <div class="grid">
+      <figure class="tall"><img src="w-window.jpg" alt="Siyah tişörtlü kadın, pencere gölgesi önünde"></figure>
+      <figure><img src="m-white-1.jpg" alt="Beyaz tişörtlü erkek portresi"></figure>
+      <figure><img src="w-portrait.jpg" alt="Siyah tişörtlü kadın portresi"></figure>
+      <figure class="tall"><img src="m-black-wall.jpg" alt="Siyah tişörtlü erkek, beton duvar önünde"></figure>
+      <figure class="wide logo-tile"><img src="logo-fabric.jpg" alt="Siyah kumaş üzerinde BLENQ logosu" style="object-fit:contain;width:auto;max-height:100%"></figure>
+      <figure><img src="w-white-sofa.jpg" alt="Beyaz tişörtlü kadın, deri koltukta"></figure>
+      <figure><img src="w-leather.jpg" alt="Siyah tişörtlü kadın, deri koltukta"></figure>
+      <figure><img src="w-back.jpg" alt="Siyah tişörtlü kadın, arkadan"></figure>
+      <figure><img src="w-seated.jpg" alt="Siyah tişörtlü kadın, oturur pozda"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.fab{background:var(--wh);color:var(--bk)}
+.fab .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.fab .pic{aspect-ratio:1;overflow:hidden}
+.fab h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:20px}
+.fab p{color:#47443f;max-width:48ch}
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-top:30px}
+.pts b{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:24px}
+.pts span{font-size:15px;color:#5d5a55}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.trio div{aspect-ratio:1;overflow:hidden}
+@media(max-width:820px){.fab .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band fab" id="kumas">
+  <div class="wrap">
+    <div>
+      <div class="pic"><img src="packaging.jpg" alt="BLENQ siyah ve beyaz tişört kutuları"></div>
+      <div class="trio">
+        <div><img src="labels.jpg" alt="Siyah ve beyaz tişört yaka etiketi"></div>
+        <div><img src="fabric.jpg" alt="Siyah pamuk kumaş dokusu"></div>
+        <div><img src="folded.jpg" alt="Katlanmış siyah ve beyaz tişörtler"></div>
+      </div>
+    </div>
+    <div>
+      <p class="small" style="color:var(--gr);margin:0 0 12px">Kumaş &amp; detay</p>
+      <h2>Az parça, doğru malzeme</h2>
+      <p>Her BLENQ tişört %100 premium pamuktan üretilir ve tek tek kutulanarak gönderilir. Kalın ribanalı yaka formunu korur, düz dikişler gövdeye temiz oturur.</p>
+      <div class="pts">
+        <div><b>%100 pamuk</b><span>Yumuşak tutum, nefes alan doku</span></div>
+        <div><b>Ribanalı yaka</b><span>Yıkamadan sonra formunu korur</span></div>
+        <div><b>Kutulu teslim</b><span>Hediye için hazır ambalaj</span></div>
+        <div><b>İki renk</b><span>Derin siyah ve kırık beyaz</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.city{position:relative;min-height:min(80svh,760px);display:grid;align-items:end;overflow:hidden}
+.city img{position:absolute;inset:0;object-position:50% 50%}
+.city::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0b00 40%,#0b0b0be6)}
+.city .in{position:relative;z-index:2;max-width:1240px;margin:0 auto;width:100%}
+.city h2{font-size:clamp(36px,5vw,64px);max-width:16ch}
+.city p{color:#cfccc6;max-width:44ch;margin:16px 0 0}
+</style>
+<section class="band city">
+  <img src="london.jpg" alt="Yağmurlu Londra sokağı, kırmızı telefon kulübesi ve Big Ben">
+  <div class="in">
+    <h2>İstanbul'dan Londra'ya, aynı sadelik</h2>
+    <p>İki şehrin yağmurlu sokaklarından ilham alan, her gardırobun temeli olacak parçalar.</p>
+  </div>
+</section>
+
+<style>
+.size{background:var(--wh);color:var(--bk)}
+.size h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:10px}
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+th,td{padding:14px 10px;border-bottom:1px solid var(--soft);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:400;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#5d5a55}
+.size .sample{margin-top:12px}
+</style>
+<section class="band size" id="beden">
+  <div class="wrap">
+    <h2>Beden rehberi</h2>
+    <p style="color:#47443f;margin:0">Ölçüler tişört düz zemine serilerek alınmıştır (cm). İki beden arasında kalırsan rahat kesim için büyüğü seç.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Beden</th><th>Göğüs (en)</th><th>Boy</th><th>Omuz</th><th>Kol boyu</th></tr></thead>
+      <tbody id="sizeRows"></tbody>
+    </table></div>
+    <p class="sample">Örnek ölçüler; gerçek kalıp ölçüleriyle güncellenmeli.</p>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--bk)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px)}
+.faq h2{font-size:clamp(34px,4.4vw,52px)}
+details{border-bottom:1px solid var(--ln)}
+summary{cursor:pointer;list-style:none;padding:20px 32px 20px 0;font-size:18px;font-weight:400;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;font-weight:300;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:#bdb9b2;max-width:60ch}
+@media(max-width:820px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="sss">
+  <div class="wrap">
+    <div><p class="small" style="color:var(--gr);margin:0 0 12px">Yardım</p><h2>Sık sorulan sorular</h2></div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--ln);padding:48px max(5vw,16px) 36px}
+footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end}
+footer .mark{font-size:34px}
+footer p{margin:6px 0 0;color:var(--gr);font-size:14px}
+footer a{color:var(--wh)}
+.legal{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+.legal a{color:var(--gr);text-decoration:none}
+</style>
+<footer>
+  <div class="wrap">
+    <div><span class="mark">BLENQ</span><p class="small" lang="en" style="letter-spacing:.3em;margin-top:8px">Premium Essentials</p></div>
+    <div>
+      <p>İletişim: <span id="mailTxt"></span> · WhatsApp: <span id="waTxt"></span></p>
+      <div class="legal" style="margin-top:12px"><a href="#sss">Mesafeli satış sözleşmesi</a><a href="#sss">İade koşulları</a><a href="#sss">KVKK aydınlatma metni</a></div>
+      <p>© <span id="yr"></span> BLENQ. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== AYARLAR: sadece bu kısmı düzenlemek yeterli ===== */
+const CONFIG = {
+  currency: "₺",
+  whatsapp: "905000000000",          // ülke koduyla, + ve boşluk olmadan
+  email: "hello@blenq.com",
+  products: [
+    { id:"siyah", name:"Siyah T-Shirt", price:1290,
+      desc:"Derin siyah, düz kesim. Tek başına da, ceketin altında da temiz durur.",
+      payLink:"",                      // Stripe / Shopier / iyzico ödeme linki buraya
+      imgs:["man-black.jpg","w-window.jpg","w-black.jpg","w-seated.jpg","label-black.jpg","fabric.jpg"] },
+    { id:"beyaz", name:"Beyaz T-Shirt", price:1290,
+      desc:"Kırık beyaz, opak dokulu pamuk. Kot ve keten pantolonun en iyi eşi.",
+      payLink:"",
+      imgs:["man-white.jpg","w-white-sofa.jpg","m-white-1.jpg","m-white-2.jpg","folded.jpg"] },
+    { id:"ikili", name:"İkili Paket · Siyah + Beyaz", price:2290,
+      desc:"Bir siyah, bir beyaz. İki temel parça, tek kutuda ve avantajlı fiyatla.",
+      payLink:"",
+      imgs:["packaging.jpg","folded.jpg","labels.jpg","logo-wall.jpg"] }
+  ],
+  sizes:["XS","S","M","L","XL","XXL"],
+  sizeChart:[["XS",46,66,42,18],["S",49,69,44,19],["M",52,71,46,20],["L",55,73,48,21],["XL",58,75,50,22],["XXL",61,77,52,23]],
+  faq:[
+    ["Kargo ne kadar sürer?","Siparişler 1–3 iş günü içinde kargoya verilir. Türkiye içi teslimat genellikle 1–3 iş günü sürer."],
+    ["Ödeme güvenli mi?","Ödeme, kart bilgilerinin doğrudan ödeme sağlayıcısında işlendiği güvenli bir sayfada alınır. Kart bilgilerin bu sitede saklanmaz."],
+    ["İade ve değişim yapabilir miyim?","Kullanılmamış ve etiketi sökülmemiş ürünlerde teslimattan itibaren 14 gün içinde iade veya beden değişimi yapabilirsin. Bunun için bize WhatsApp veya e-posta ile yaz."],
+    ["Yıkama talimatı nedir?","30°C'de ters çevirerek yıka, kurutma makinesi kullanma, tersinden düşük ısıda ütüle."],
+    ["Beden seçemedim, ne yapmalıyım?","Beden rehberindeki ölçüleri en sevdiğin tişörtle karşılaştır. Emin olamazsan WhatsApp'tan yaz, yardımcı olalım."]
+  ]
+};
+/* ===================================================== */
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString("tr-TR")+" "+CONFIG.currency;
+const state={};
+
+$("#products").innerHTML=CONFIG.products.map(p=>{
+  state[p.id]={size:null,img:0};
+  return `<article class="prod" data-id="${esc(p.id)}">
+    <div class="gal">
+      <div class="main"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}"></div>
+      <div class="thumbs">${p.imgs.map((im,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===0}" aria-label="Görsel ${i+1}"><img src="${esc(im)}" alt=""></button>`).join("")}</div>
+    </div>
+    <div class="info">
+      <h3>${esc(p.name)}</h3>
+      <p class="price">${fmt(p.price)}</p>
+      <p class="sample">Örnek fiyat</p>
+      <p>${esc(p.desc)}</p>
+      <p class="lbl"><span>Beden</span><a href="#beden">Beden rehberi</a></p>
+      <div class="sizes" role="group" aria-label="Beden">${CONFIG.sizes.map(s=>`<button type="button" data-s="${s}" aria-pressed="false">${s}</button>`).join("")}</div>
+      <div class="acts">
+        <a class="btn buy" href="#" target="_blank" rel="noopener">Satın al</a>
+        <a class="btn wa" target="_blank" rel="noopener" href="#">WhatsApp ile sipariş ver</a>
+      </div>
+      <p class="note" aria-live="polite"></p>
+      <ul class="feat"><li><span>Kumaş</span><span>%100 premium pamuk</span></li><li><span>Kargo</span><span>1–3 iş günü</span></li><li><span>İade</span><span>14 gün içinde</span></li></ul>
+    </div>
+  </article>`;}).join("");
+
+function waLink(p,size){
+  const msg=`Merhaba, BLENQ ${p.name} sipariş vermek istiyorum. Beden: ${size||"?"}`;
+  return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+}
+function payUrl(p,size){
+  if(!p.payLink) return "";
+  if(/buy\.stripe\.com/.test(p.payLink)){
+    const u=new URL(p.payLink);
+    u.searchParams.set("client_reference_id",`BLENQ-${p.id}-${size}`.replace(/[^A-Za-z0-9_-]/g,""));
+    return u.toString();
+  }
+  return p.payLink;
+}
+
+document.querySelectorAll(".prod").forEach(el=>{
+  const p=CONFIG.products.find(x=>x.id===el.dataset.id), st=state[p.id];
+  const main=el.querySelector(".main img"), note=el.querySelector(".note"), wa=el.querySelector(".wa");
+  wa.href=waLink(p,null);
+  el.querySelectorAll(".thumbs button").forEach(b=>b.addEventListener("click",()=>{
+    st.img=+b.dataset.i; main.style.opacity=0;
+    setTimeout(()=>{main.src=""+p.imgs[st.img];main.style.opacity=1},180);
+    el.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  }));
+  el.querySelectorAll(".sizes button").forEach(b=>b.addEventListener("click",()=>{
+    st.size=b.dataset.s; note.textContent="";
+    el.querySelectorAll(".sizes button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+    wa.href=waLink(p,st.size);
+  }));
+  const buy=el.querySelector(".buy");
+  buy.addEventListener("click",e=>{
+    if(!st.size){e.preventDefault();note.textContent="Lütfen önce bir beden seç.";return}
+    const url=payUrl(p,st.size);
+    if(!url){e.preventDefault();note.textContent="Online ödeme çok yakında. Şimdilik WhatsApp ile sipariş verebilirsin.";return}
+    buy.href=url;
+  });
+});
+
+$("#sizeRows").innerHTML=CONFIG.sizeChart.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("");
+$("#faqList").innerHTML=CONFIG.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+$("#mailTxt").innerHTML=`<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`;
+$("#waTxt").innerHTML=`<a target="_blank" rel="noopener" href="https://wa.me/${esc(CONFIG.whatsapp)}">+${esc(CONFIG.whatsapp)}</a>`;
+$("#yr").textContent=new Date().getFullYear();
+
+const top=$("#top"), onScroll=()=>top.classList.toggle("solid",scrollY>60);
+addEventListener("scroll",onScroll,{passive:true}); onScroll();
+}
+</script>
+</body>
+</html>
