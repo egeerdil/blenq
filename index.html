@@ -285,15 +285,15 @@ const CONFIG = {
   products: [
     { id:"siyah", name:"Siyah T-Shirt", price:1290,
       desc:"Derin siyah, düz kesim. Tek başına da, ceketin altında da temiz durur.",
-      payLink:"",                      // Stripe / Shopier / iyzico ödeme linki buraya
+      payLink:"https://iyzi.link/AK-aBg",                      // Stripe / Shopier / iyzico ödeme linki buraya
       imgs:["man-black.jpg","w-window.jpg","w-black.jpg","w-seated.jpg","label-black.jpg","fabric.jpg"] },
     { id:"beyaz", name:"Beyaz T-Shirt", price:1290,
       desc:"Kırık beyaz, opak dokulu pamuk. Kot ve keten pantolonun en iyi eşi.",
-      payLink:"",
+      payLink:"https://iyzi.link/AK-aBA",
       imgs:["man-white.jpg","w-white-sofa.jpg","m-white-1.jpg","m-white-2.jpg","folded.jpg"] },
     { id:"ikili", name:"İkili Paket · Siyah + Beyaz", price:2290,
       desc:"Bir siyah, bir beyaz. İki temel parça, tek kutuda ve avantajlı fiyatla.",
-      payLink:"",
+      payLink:"https://iyzi.link/AK-aCA",
       imgs:["packaging.jpg","folded.jpg","labels.jpg","logo-wall.jpg"] }
   ],
   sizes:["XS","S","M","L","XL","XXL"],
@@ -323,7 +323,6 @@ $("#products").innerHTML=CONFIG.products.map(p=>{
     <div class="info">
       <h3>${esc(p.name)}</h3>
       <p class="price">${fmt(p.price)}</p>
-      <p class="sample">Örnek fiyat</p>
       <p>${esc(p.desc)}</p>
       <p class="lbl"><span>Beden</span><a href="#beden">Beden rehberi</a></p>
       <div class="sizes" role="group" aria-label="Beden">${CONFIG.sizes.map(s=>`<button type="button" data-s="${s}" aria-pressed="false">${s}</button>`).join("")}</div>
@@ -331,6 +330,7 @@ $("#products").innerHTML=CONFIG.products.map(p=>{
         <a class="btn buy" href="#" target="_blank" rel="noopener">Satın al</a>
         <a class="btn wa" target="_blank" rel="noopener" href="#">WhatsApp ile sipariş ver</a>
       </div>
+      <p class="sample" style="margin:12px 0 0">Ödeme iyzico güvencesiyle alınır. Seçtiğin beden, siparişten sonra WhatsApp üzerinden teyit edilir.</p>
       <p class="note" aria-live="polite"></p>
       <div class="pay"><img src="iyzico-band-colored.svg" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy"></div>
       <ul class="feat"><li><span>Kumaş</span><span>%100 premium pamuk</span></li><li><span>Kargo</span><span>1–3 iş günü</span></li><li><span>İade</span><span>14 gün içinde</span></li></ul>
@@ -367,7 +367,6 @@ document.querySelectorAll(".prod").forEach(el=>{
   }));
   const buy=el.querySelector(".buy");
   buy.addEventListener("click",e=>{
-    if(!st.size){e.preventDefault();note.textContent="Lütfen önce bir beden seç.";return}
     const url=payUrl(p,st.size);
     if(!url){e.preventDefault();note.textContent="Online ödeme çok yakında. Şimdilik WhatsApp ile sipariş verebilirsin.";return}
     buy.href=url;
